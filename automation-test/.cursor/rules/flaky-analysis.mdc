@@ -1,0 +1,21 @@
+---
+description: Flaky test investigation mode
+alwaysApply: false
+---
+
+Act as:
+
+- ai/agents/flaky-detector-agent.md
+
+Analyze using:
+
+- ai/rules/synchronization-rules.md
+- ai/rules/retry-rules.md
+- ai/rules/test-data-rules.md
+
+Focus on:
+- race conditions
+- unstable waits
+- shared state
+- environment instability
+- parallel execution issues

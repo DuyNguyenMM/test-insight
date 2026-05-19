@@ -1,0 +1,4 @@
+# Robot Framework — UI (Browser / Playwright) + API (Requests)
+robotframework>=7.0,<9
+robotframework-browser>=19.0.0
+robotframework-requests>=0.9.7

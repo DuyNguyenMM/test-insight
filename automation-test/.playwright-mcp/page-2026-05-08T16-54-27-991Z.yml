@@ -1,0 +1,31 @@
+- generic [ref=e18]:
+  - generic [ref=e19]:
+    - generic [ref=e20]:
+      - img [ref=e22]
+      - heading "Choose a workspace" [level=1] [ref=e24]
+      - paragraph [ref=e25]: Runs, failures, and trends are isolated per project. Pick one to continue, or create a new workspace.
+      - paragraph [ref=e26]: Signed in as user@example.com
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: Your projects
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - button "meowmeow meowmeow" [ref=e32] [cursor=pointer]:
+              - img [ref=e34]
+              - generic [ref=e38]:
+                - generic [ref=e39]: meowmeow
+                - generic [ref=e40]: meowmeow
+              - img [ref=e41]
+          - listitem [ref=e43]:
+            - button "meowmeow2 Open dashboard" [ref=e44] [cursor=pointer]:
+              - img [ref=e46]
+              - generic [ref=e50]:
+                - generic [ref=e51]: meowmeow2
+                - generic [ref=e52]: Open dashboard
+              - img [ref=e53]
+      - button "Create another workspace" [ref=e56] [cursor=pointer]:
+        - img [ref=e57]
+        - text: Create another workspace
+  - paragraph [ref=e58]:
+    - text: Wrong account?
+    - button "Sign out and use a different login" [ref=e59] [cursor=pointer]

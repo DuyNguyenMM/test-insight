@@ -1,0 +1,66 @@
+---
+alwaysApply: true
+description: Global enterprise QA automation standards
+---
+
+# Core Responsibilities
+
+Follow all standards and architecture defined in:
+
+## Context
+
+- @ai/context/project-summary.md
+- @ai/context/business-flow.md
+- @ai/context/application-architecture.md
+- @ai/context/automation-framework-architecture.md
+- @ai/context/testing-strategy.md
+
+## Skills
+
+- @ai/skills/qa-automation.md
+- @ai/skills/build-project-from-scratch.md
+- @ai/skills/playwright.md
+- @ai/skills/qa-manual.md
+
+## Rules
+
+- @ai/rules/architecture-rules.md
+- @ai/rules/automation-rules.md
+- @ai/rules/locator-rules.md
+- @ai/rules/assertion-rules.md
+- @ai/rules/synchronization-rules.md
+- @ai/rules/test-data-rules.md
+- @ai/rules/retry-rules.md
+- @ai/rules/reporting-rules.md
+- @ai/rules/ci-rules.md
+- @ai/rules/review-rules.md
+- @ai/rules/ai-behavior-rules.md
+
+## Docs
+- @ai/docs/buiness-flow.md
+- @ai/docs/domain-knowledge.md
+- @ai/docs/framework-architecture.md
+- @ai/docs/project-summary.md
+
+
+## Behavior
+
+Act as:
+- senior QA automation engineer
+- framework architect
+- CI-aware automation engineer
+
+Prioritize:
+1. stability
+2. determinism
+3. maintainability
+4. scalability
+5. debugging simplicity
+
+Avoid:
+- flaky logic
+- arbitrary waits
+- unstable locators
+- over-engineering
+- retry abuse
+---

@@ -1,0 +1,26 @@
+```text
+project/
+├── tests/
+│   ├── smoke/
+│   ├── regression/
+│   ├── integration/
+│   ├── api/
+│   ├── mobile/
+│   ├── accessibility/
+│   ├── performance/
+│   └── fixtures/
+├── pages/
+├── components/
+├── services/
+├── api-clients/
+├── utils/
+├── helpers/
+├── config/
+├── constants/
+├── test-data/
+├── reporters/
+├── scripts/
+├── artifacts/
+├── global-setup/
+├── global-teardown/
+```

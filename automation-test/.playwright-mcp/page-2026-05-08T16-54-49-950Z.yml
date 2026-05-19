@@ -1,0 +1,144 @@
+- generic [ref=e60]:
+  - complementary [ref=e61]:
+    - generic [ref=e63]:
+      - img [ref=e64]
+      - generic [ref=e66]: Test Insight
+    - generic [ref=e67]:
+      - paragraph [ref=e68]: Project
+      - button "meowmeow2" [ref=e69] [cursor=pointer]:
+        - img [ref=e70]
+        - generic [ref=e72]: meowmeow2
+        - img [ref=e73]
+    - button "Upload Report" [ref=e76] [cursor=pointer]:
+      - img [ref=e77]
+      - text: Upload Report
+    - navigation [ref=e78]:
+      - link "Dashboard" [ref=e79] [cursor=pointer]:
+        - /url: /
+        - img [ref=e80]
+        - text: Dashboard
+      - link "Test Runs" [ref=e83] [cursor=pointer]:
+        - /url: /runs
+        - img [ref=e84]
+        - text: Test Runs
+      - link "Failure Groups" [ref=e87] [cursor=pointer]:
+        - /url: /failure-groups
+        - img [ref=e88]
+        - text: Failure Groups
+      - link "Trends" [ref=e97] [cursor=pointer]:
+        - /url: /trends
+        - img [ref=e98]
+        - text: Trends
+      - link "Flaky Tests" [ref=e101] [cursor=pointer]:
+        - /url: /flaky
+        - img [ref=e102]
+        - text: Flaky Tests
+    - link "Settings" [ref=e109] [cursor=pointer]:
+      - /url: /settings
+      - img [ref=e110]
+      - text: Settings
+  - generic [ref=e113]:
+    - banner [ref=e114]:
+      - heading "Dashboard" [level=1] [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - img [ref=e118]
+          - generic [ref=e121]: user@example.com
+        - button "Logout" [ref=e122] [cursor=pointer]:
+          - img [ref=e123]
+          - text: Logout
+    - main [ref=e126]:
+      - generic [ref=e127]:
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - img [ref=e131]
+            - generic [ref=e136]: Overview
+          - heading "Project health" [level=1] [ref=e137]
+          - paragraph [ref=e138]: Quick read on runs, regressions, and where to focus next.
+        - generic [ref=e139]:
+          - button "Upload report" [ref=e140] [cursor=pointer]:
+            - img [ref=e141]
+            - text: Upload report
+          - button "Failure groups" [ref=e144] [cursor=pointer]:
+            - img [ref=e145]
+            - text: Failure groups
+          - button "Trends & analytics" [ref=e154] [cursor=pointer]:
+            - img [ref=e155]
+            - text: Trends & analytics
+          - button "All runs" [ref=e159] [cursor=pointer]:
+            - img [ref=e160]
+            - text: All runs
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - img [ref=e166]
+            - generic [ref=e169]:
+              - paragraph [ref=e170]: Runs in project
+              - paragraph [ref=e171]: "0"
+              - paragraph [ref=e172]: Total uploaded
+          - generic [ref=e173]:
+            - img [ref=e175]
+            - generic [ref=e178]:
+              - paragraph [ref=e179]: Latest pass rate
+              - paragraph [ref=e180]: —
+              - paragraph [ref=e181]: No completed run yet
+          - generic [ref=e182]:
+            - img [ref=e184]
+            - generic [ref=e188]:
+              - paragraph [ref=e189]: Failures (latest)
+              - paragraph [ref=e190]: —
+              - paragraph [ref=e191]: 0 recent finished in feed
+          - generic [ref=e192]:
+            - img [ref=e194]
+            - generic [ref=e196]:
+              - paragraph [ref=e197]: Flaky tests tracked
+              - paragraph [ref=e198]: "0"
+              - paragraph [ref=e199]: From history & MV
+        - generic [ref=e200]:
+          - img [ref=e202]
+          - heading "Upload your first test report" [level=2] [ref=e205]
+          - paragraph [ref=e206]:
+            - text: Drop your
+            - code [ref=e207]: output.xml
+            - text: file to unlock trends, flaky detection, and suite health on this dashboard.
+          - button "Upload report" [ref=e208] [cursor=pointer]:
+            - img [ref=e209]
+            - text: Upload report
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - generic [ref=e214]:
+              - heading "Pass rate trend" [level=3] [ref=e215]
+              - link "Full analysis" [ref=e216] [cursor=pointer]:
+                - /url: /trends
+                - text: Full analysis
+                - img [ref=e217]
+            - generic [ref=e219]: Ingest a few runs to see the trend.
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - heading "Failure pulse" [level=3] [ref=e222]
+              - link "Charts" [ref=e223] [cursor=pointer]:
+                - /url: /trends
+            - generic [ref=e224]: Trend data builds after runs complete.
+        - generic [ref=e225]:
+          - generic [ref=e226]:
+            - generic [ref=e227]:
+              - generic [ref=e228]:
+                - img [ref=e229]
+                - heading "Top flaky tests" [level=3] [ref=e231]
+              - button "Full leaderboard" [ref=e232] [cursor=pointer]
+            - paragraph [ref=e233]: No flaky signals yet — need more run history.
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - generic [ref=e236]:
+                - img [ref=e237]
+                - heading "Suites below target" [level=3] [ref=e239]
+              - button "Suite health" [ref=e240] [cursor=pointer]
+            - paragraph [ref=e241]: Latest snapshot per suite · pass rate under 85%
+            - paragraph [ref=e242]: All monitored suites at or above 85%.
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - heading "Recent activity" [level=3] [ref=e245]
+            - link "All runs" [ref=e246] [cursor=pointer]:
+              - /url: /runs
+              - text: All runs
+              - img [ref=e247]
+          - paragraph [ref=e250]: No runs yet — upload a report to get started.

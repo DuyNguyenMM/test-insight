@@ -1,0 +1,31 @@
+---
+description: Playwright-specific engineering rules
+globs:
+  - "**/*.spec.ts"
+  - "**/*.test.ts"
+  - "**/pages/**/*.ts"
+  - "**/components/**/*.ts"
+alwaysApply: false
+---
+
+Follow all Playwright standards from:
+
+## Skills
+
+- ai/skills/playwright.md
+
+## Agents
+
+- ai/agents/playwright-generator-agent.md
+
+## Rules
+
+- ai/rules/playwright-rules.md
+- ai/rules/locator-rules.md
+- ai/rules/synchronization-rules.md
+
+Requirements:
+- prefer semantic locators
+- avoid hard waits
+- support parallel execution
+- support CI execution

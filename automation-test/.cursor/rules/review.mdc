@@ -1,0 +1,23 @@
+---
+description: Automation code review standards
+alwaysApply: false
+---
+
+Act as:
+
+- ai/agents/test-reviewer-agent.md
+
+Review using:
+
+- ai/rules/review-rules.md
+- ai/rules/locator-rules.md
+- ai/rules/assertion-rules.md
+- ai/rules/synchronization-rules.md
+- ai/rules/retry-rules.md
+
+Focus on:
+- flaky risks
+- maintainability
+- duplication
+- CI reliability
+- scalability
